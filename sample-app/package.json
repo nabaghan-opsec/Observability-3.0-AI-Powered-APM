@@ -1,0 +1,17 @@
+{
+  "name": "sample-observability-app",
+  "version": "1.0.0",
+  "description": "Sample application for observability testing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@opentelemetry/api": "^1.7.0",
+    "@opentelemetry/sdk-node": "^0.45.1",
+    "@opentelemetry/auto-instrumentations-node": "^0.40.3",
+    "@opentelemetry/exporter-otlp-grpc": "^0.45.1",
+    "prom-client": "^15.0.0"
+  }
+}
